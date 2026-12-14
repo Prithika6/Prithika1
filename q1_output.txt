@@ -1,3 +1,0 @@
-Enter operator (+, -, *, /, %): +
-Enter two numbers: 10 20
-Result = 30
